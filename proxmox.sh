@@ -5,6 +5,7 @@
 #  En la consola del nodo Proxmox (como root), una sola línea:
 #    bash -c "$(curl -fsSL https://raw.githubusercontent.com/indigo2121/tclock-instalar/main/proxmox.sh)"
 #
+#  Copia pública: indigo2121/tclock-instalar/proxmox.sh (mantener iguales).
 #  Este archivo es público y no contiene nada secreto: pide el código de acceso que PRESIONLAB entrega a cada
 #  empresa, lo comprueba y con él baja y abre el instalador de TClock, que sigue guiando paso a paso.
 #  Uso solo con autorización de PRESIONLAB. © 2026 PRESIONLAB. Todos los derechos reservados.
